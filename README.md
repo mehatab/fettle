@@ -70,7 +70,7 @@ update the cron time in the following line.
 
 - Monitoring
     - Github Workflow will be triggered every 1 Hr (Configurable) to visit the website.
-    - Response status and response time is commited to github repository.
+    - Response status and response time is committed to github repository.
 
 - Incidents
     - Github issue is used for incident management.
